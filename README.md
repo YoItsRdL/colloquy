@@ -109,6 +109,10 @@ node build.mjs --vault "/path/to/a/test/vault"
 No runtime dependencies. One build dependency, esbuild, and the build script is short enough
 to read in full.
 
+## Author
+
+Made by [Ibon Escalada](https://ibon.work).
+
 ## Support
 
 Colloquy is free and stays free. If it has been useful,
